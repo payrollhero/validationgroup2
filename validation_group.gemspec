@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
   s.summary = "Validation groups for ActiveRecord"
   s.test_files = ["test/validation_group_test.rb"]
 
-  s.add_runtime_dependency 'activerecord', '> 5.2', '< 8.1'
+  s.add_runtime_dependency 'activerecord', '> 5.2', '< 8.2'
   s.add_development_dependency 'bundler', '> 1.17'
   s.add_development_dependency 'rake', '> 0.8'
   s.add_development_dependency 'simplecov'
