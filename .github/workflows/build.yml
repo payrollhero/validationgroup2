@@ -15,9 +15,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        gemfile: ["rails-7.0.x"]
-        ruby: [3.1]
+        gemfile: ["rails-7.0.x", "rails-8.0.x"]
+        ruby: [3.2, 3.3]
         include:
+          - gemfile: rails-7.0.x
+            ruby: '3.1'
           - gemfile: rails-7.0.x
             ruby: '3.0'
           - gemfile: rails-7.0.x
